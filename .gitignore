@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+build/
+dist/
+*.pyz
+
+# Web
+node_modules/
+
+# Local files
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store
+
+# LaTeX build artifacts
+slide/*.aux
+slide/*.log
+slide/*.nav
+slide/*.out
+slide/*.snm
+slide/*.toc

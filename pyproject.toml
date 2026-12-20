@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asympta"
+version = "0.4.0"
+readme = "README.md"
+description = "Static execution-count bounds for a C++17 subset"
+requires-python = ">=3.10"
+
+[project.scripts]
+asympta = "asympta.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["asympta", "asympta.*"]
+namespaces = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+include = ["asympta/**/*.py", "tests/**/*.py", "tools/**/*.py"]
+
+[tool.ruff.format]
+quote-style = "preserve"
